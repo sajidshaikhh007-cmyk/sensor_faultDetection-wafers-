@@ -8,4 +8,4 @@ DATABASE:MONGO DB
 <br/>
 
 Remeber:
-The data uploaded on mongo DB expire so again connect to it and fetch data from mongo 
+The data set uploaded on mongo DB expire so again connect to it and fetch data from mongo 
